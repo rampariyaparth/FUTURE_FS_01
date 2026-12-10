@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Rampariya Parth, BCA student and Full Stack Web Developer.">
+  <title>Rampariya Parth | Portfolio</title>
+
+  <!-- Bootstrap 5.3.6 (local files; works offline) -->
+  <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+  <main class="site">
+    <header class="site-header">
+      <a class="brand" href="#home">Parth<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch theme" onclick="togglePortfolioTheme()">
+          <span class="theme-icon" aria-hidden="true">☀</span>
+        </button>
+        <a class="nav-cta" href="#contact">Let's Connect</a>
+      </div>
+    </header>
+
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow">Hello, I'm</div>
+        <h1>Rampariya Parth</h1>
+        <p class="role">Full Stack Web Developer</p>
+        <p class="intro">I’m a BCA student passionate about web development and database-driven applications. I enjoy creating practical projects and learning technologies that solve real-world problems.</p>
+        <div class="actions">
+          <a class="btn-primary-custom" href="#projects">View My Work</a>
+          <a class="btn-outline-custom" href="https://www.linkedin.com/in/parth-rampariya/" target="_blank" rel="noreferrer">LinkedIn Profile</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="assets/images/profile.jpg" alt="Rampariya Parth profile photo"
+             onerror="this.hidden=true; document.getElementById('profile-fallback').hidden=false;">
+        <div id="profile-fallback" class="photo-placeholder" hidden>RP</div>
+      </div>
+    </section>
+
+    <section class="tech-strip" aria-label="Technologies">
+      <div class="strip-label">TECHNOLOGIES I WORK WITH</div>
+      <div class="tech-list">
+        <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+        <span>PHP</span><span>MySQL</span><span>Java</span>
+      </div>
+    </section>
+
+    <section class="skills" aria-label="Skills">
+      <div class="skill-card"><strong>90%</strong><span>Full Stack</span></div>
+      <div class="skill-card"><strong>85%</strong><span>SQL</span></div>
+      <div class="skill-card"><strong>90%</strong><span>Java</span></div>
+      <div class="skill-card"><strong>85%</strong><span>Python</span></div>
+      <div class="skill-card"><strong>80%</strong><span>Node.js</span></div>
+    </section>
+
+    <section class="content-section" id="about">
+      <div class="section-kicker">A little about me</div>
+      <h2>About Me</h2>
+      <div class="about-grid">
+        <p>I am a motivated BCA student with a strong interest in web development and database-driven applications. I enjoy building practical projects using technologies like HTML, CSS, JavaScript, PHP, and MySQL. I’m passionate about learning new technologies and applying my skills to solve real-world problems while growing as a professional in the tech industry.</p>
+        <div class="details">
+          <div class="detail"><b>PROFILE</b>Full Stack &amp; Web Development</div>
+          <div class="detail"><b>EDUCATION</b>Bachelor of Computer Application (BCA)</div>
+          <div class="detail"><b>LOCATION</b>Rajkot, India</div>
+          <div class="detail"><b>LANGUAGES</b>English, Hindi, Gujarati</div>
+          <div class="detail"><b>OTHER SKILLS</b>Excel, Git &amp; SEO</div>
+          <div class="detail"><b>INTERESTS</b>Traveling, Swimming</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="education">
+      <div class="section-kicker">My journey</div>
+      <h2>Education &amp; Experience</h2>
+      <div class="cards">
+        <article class="info-card">
+          <div class="date">2024 — 2027</div>
+          <h3>Bachelor of Computer Application</h3>
+          <p>Geetanjali Group of Colleges<br>Currently pursuing — TY</p>
+        </article>
+        <article class="info-card">
+          <div class="date">2023 — 2024</div>
+          <h3>Higher Secondary School</h3>
+          <p>Om Vidhiyalay<br>Grade: First class distinction</p>
+        </article>
+        <article class="info-card full-card">
+          <div class="date">PRACTICAL EXPERIENCE</div>
+          <h3>Academic Projects</h3>
+          <p>I do not have formal professional work experience yet. I have gained practical experience through academic projects in web development and database management, using HTML, CSS, JavaScript, PHP, and MySQL.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section" id="projects">
+      <div class="section-kicker">What I've built</div>
+      <h2>Featured Project</h2>
+      <article class="project-card">
+        <h3>Car Rental Management System</h3>
+        <p>A Car Rental System designed to facilitate the management and operation of a car rental business.</p>
+        <a href="https://github.com/rampariyaparth/" target="_blank" rel="noreferrer">Explore on GitHub ↗</a>
+      </article>
+      <p class="muted project-note">More projects are available on my GitHub profile.</p>
+      <a class="btn-primary-custom" href="https://github.com/rampariyaparth/" target="_blank" rel="noreferrer">Visit GitHub</a>
+    </section>
+
+    <section class="content-section" id="contact">
+      <div class="section-kicker">Get in touch</div>
+      <h2>Contact Me</h2>
+      <div class="contact-grid">
+        <div class="contact-item"><small>LOCATION</small><p>Rajkot, India</p></div>
+        <div class="contact-item"><small>EMAIL</small><p><a href="mailto:rampariyaparth355@gmail.com">rampariyaparth355@gmail.com</a></p></div>
+        <div class="contact-item"><small>PROFILES</small><p><a href="https://github.com/rampariyaparth/" target="_blank" rel="noreferrer">GitHub</a> · <a href="https://www.linkedin.com/in/parth-rampariya/" target="_blank" rel="noreferrer">LinkedIn</a></p></div>
+      </div>
+    </section>
+
+    <footer>© <span id="year"></span> Rampariya Parth. All rights reserved.</footer>
+  </main>
+
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    // Direct theme toggle fallback, independent of the external main.js file.
+    function togglePortfolioTheme() {
+      var root = document.documentElement;
+      var next = root.getAttribute("data-theme") === "light" ? "dark" : "light";
+      root.setAttribute("data-theme", next);
+      var icon = document.querySelector("#theme-toggle .theme-icon");
+      if (icon) icon.textContent = next === "dark" ? "☀" : "☾";
+      var button = document.getElementById("theme-toggle");
+      if (button) {
+        button.setAttribute("aria-label", "Switch to " + (next === "dark" ? "light" : "dark") + " mode");
+        button.setAttribute("title", "Switch to " + (next === "dark" ? "light" : "dark") + " mode");
+      }
+      try { localStorage.setItem("parth-portfolio-theme", next); } catch (e) {}
+    }
+    (function () {
+      try {
+        var saved = localStorage.getItem("parth-portfolio-theme");
+        if (saved === "light" || saved === "dark") {
+          document.documentElement.setAttribute("data-theme", saved);
+          var icon = document.querySelector("#theme-toggle .theme-icon");
+          if (icon) icon.textContent = saved === "dark" ? "☀" : "☾";
+        }
+      } catch (e) {}
+    })();
+  </script>
+</body>
+</html>
